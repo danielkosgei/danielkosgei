@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="210" viewBox="0 0 440 210" role="img" aria-label="stats">
+  <style>text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }</style>
+  <rect x="1" y="1" width="438" height="208" rx="10" fill="#1d2021" stroke="#3c3836" stroke-width="2"/>
+  <text x="24" y="38" font-size="16" font-weight="700" fill="#fe8019">&gt;</text>
+  <text x="44" y="38" font-size="16" font-weight="700" fill="#ebdbb2">stats</text>
+  <rect x="24" y="48" width="392" height="2" rx="1" fill="#3c3836"/>
+  <rect x="24" y="48" width="34" height="2" rx="1" fill="#fabd2f"/>
+<rect x="24" y="70" width="4" height="18" rx="2" fill="#fabd2f"/>
+  <text x="40" y="84" font-size="14" fill="#928374">public repos</text>
+  <text x="416" y="84" font-size="16" font-weight="700" fill="#ebdbb2" text-anchor="end">21</text>
+  <rect x="24" y="100" width="4" height="18" rx="2" fill="#fe8019"/>
+  <text x="40" y="114" font-size="14" fill="#928374">stars earned</text>
+  <text x="416" y="114" font-size="16" font-weight="700" fill="#ebdbb2" text-anchor="end">16</text>
+  <rect x="24" y="130" width="4" height="18" rx="2" fill="#8ec07c"/>
+  <text x="40" y="144" font-size="14" fill="#928374">followers</text>
+  <text x="416" y="144" font-size="16" font-weight="700" fill="#ebdbb2" text-anchor="end">7</text>
+  <rect x="24" y="160" width="4" height="18" rx="2" fill="#83a598"/>
+  <text x="40" y="174" font-size="14" fill="#928374">on github since</text>
+  <text x="416" y="174" font-size="16" font-weight="700" fill="#ebdbb2" text-anchor="end">2017</text>
+</svg>
